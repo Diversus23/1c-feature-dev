@@ -55,7 +55,6 @@ description: Use when periodically triaging tracker tasks of the project set by 
 ### Отмена — нужен ≥1 сильный признак. При сомнении → ОСТАВИТЬ.
 - по содержанию: фича сделана иначе / потеряла смысл / направление закрыто;
 - очень старая и без активности (давние `created_at` и `updated_at`, нет свежих комментариев по `last_comment_at`);
-- явно относится к дореформенной версии, заменённой в 4.0 (проект `it4_dev`);
 - дубликат более свежей задачи (точечный `search_tasks` по ключевым словам — только для подозреваемых, не на каждую задачу).
 
 ### Перенос
@@ -73,13 +72,7 @@ description: Use when periodically triaging tracker tasks of the project set by 
 
 | Тема задачи | Целевой проект (`symbolic_code`) |
 |---|---|
-| сайт, лендинг, веб-страница | `site` |
-| мобильное приложение, Android, iOS | `mobilnoe-prilozhenie-upravlenie-it-otdelom-8` |
-| версия 4.0 / редизайн 4.0 | `it4_dev` |
-| Telegram-бот | `telegram_dev` |
-| SLA 4.0 | `sla-uit-40` |
-| идея / направление на будущее | `roadmap` |
-| документация / docusaurus | уточнить у пользователя: `docsinum` или `docusaurus` |
+| <тема, например «сайт», «мобильное приложение»> | <symbolic_code вашего проекта> |
 
 ## Шаблоны комментариев
 
