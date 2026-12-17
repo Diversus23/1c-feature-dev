@@ -1,7 +1,8 @@
 ---
 name: brainstorm
-description: "Этот скилл следует использовать перед любой творческой работой — созданием фич, разработкой компонентов, добавлением функциональности или изменением поведения. Помогает прояснить намерения пользователя, требования и дизайн до реализации."
+description: "Use before creating features or components, adding functionality or changing behavior. Clarify intent, requirements and design before implementation."
 ---
+<!-- Generated from UIT export. Edit upstream, not here. -->
 
 ## Обзор
 
@@ -33,7 +34,7 @@ description: "Этот скилл следует использовать пер
 ## После дизайна
 
 **Документация:**
-- Запишите утверждённый дизайн в `.tasks/plans/YYYY-MM-DD-<topic>-design.md`
+- Запишите утвержденный дизайн в `.tasks/[YYYY]/[MM]/[DD]/[NNNNN]-[topic]/02-design.md` (без номера задачи — `[topic]/`). При продолжении через `1c-feature-dev` передайте путь к этой папке и следуйте resume.md (`1c-feature-dev/resume.md`): дизайн служит исходным материалом, а его одобрение не заменяет одобрение плана реализации.
 
 ## Ключевые принципы
 

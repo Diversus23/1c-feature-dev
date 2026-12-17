@@ -5,18 +5,74 @@
     "email": "barilkovetaly@gmail.com"
   },
   "metadata": {
-    "description": "Плагины для разработки доработок в конфигурациях 1С:Предприятие",
-    "version": "1.1.2"
+    "description": "Скиллы AI-агентов для разработки на 1С:Предприятие 8.3 в EDT",
+    "version": "2.0.0"
   },
   "plugins": [
     {
       "name": "1c-feature-dev",
       "source": "./",
-      "description": "7-фазный воркфлоу разработки доработок 1С с агентами для анализа кодовой базы, проектирования архитектуры и проверки качества",
-      "version": "1.1.2",
+      "version": "2.0.0",
       "author": {
-        "name": "Barilko Vitaly"
-      }
+        "name": "Barilko Vitaly",
+        "email": "barilkovetaly@gmail.com"
+      },
+      "license": "MIT",
+      "description": "4-фазный воркфлоу доработок 1С, нормы 1С/БСП, скиллы платформы и EDT MCP, YAXUnit, роли субагентов",
+      "skills": [
+        "./skills/1c-attachable-commands",
+        "./skills/1c-dcs",
+        "./skills/1c-dev-docs",
+        "./skills/1c-feature-dev",
+        "./skills/1c-forms",
+        "./skills/1c-obj-lifecycle",
+        "./skills/1c-queries",
+        "./skills/1c-standards",
+        "./skills/1c-transactions",
+        "./skills/1c-users-docs",
+        "./skills/brainstorm",
+        "./skills/edt-mcp-project-code-research",
+        "./skills/edt-mcp-project-comparison",
+        "./skills/edt-mcp-project-external-objects",
+        "./skills/edt-mcp-project-forms",
+        "./skills/edt-mcp-project-local-fix",
+        "./skills/edt-mcp-project-maintenance",
+        "./skills/edt-mcp-project-metadata",
+        "./skills/edt-mcp-project-profiling",
+        "./skills/edt-mcp-project-query-dcs",
+        "./skills/edt-mcp-project-runtime-debug",
+        "./skills/edt-mcp-project-session",
+        "./skills/edt-mcp-project-translation",
+        "./skills/edt-mcp-project-workmate",
+        "./skills/yaxunit-testing"
+      ],
+      "agents": [
+        "./agents/1c-code-architect.md",
+        "./agents/1c-code-explorer.md",
+        "./agents/1c-code-reviewer.md",
+        "./agents/1c-code-simplifier.md",
+        "./agents/1c-code-test-vanessa.md",
+        "./agents/1c-code-test-yaxunit.md",
+        "./agents/1c-code-writer.md"
+      ]
+    },
+    {
+      "name": "uit-tracker",
+      "source": "./",
+      "version": "2.0.0",
+      "author": {
+        "name": "Barilko Vitaly",
+        "email": "barilkovetaly@gmail.com"
+      },
+      "license": "MIT",
+      "description": "Интеграция с трекером «Управление IT-отделом 8»: работа по задачам, автономный режим, триаж бэклога",
+      "skills": [
+        "./skills/uit-tracker-triage",
+        "./skills/uit-tracker-workflow"
+      ],
+      "agents": [
+        "./agents/ticket-responder.md"
+      ]
     }
   ]
 }
